@@ -31,6 +31,7 @@ pip install biopython
 
 Run the program 
 python sequence_analyzer.py NC_012920.1.fasta
+!python sequence_analyzer.py sequence.fasta
 
 output:
 The program generates a csv file containing
